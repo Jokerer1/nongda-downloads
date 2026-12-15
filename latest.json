@@ -1,0 +1,27 @@
+{
+  "name": "ChillEast",
+  "versionName": "1.2.4",
+  "versionCode": 2021,
+  "platform": "android",
+  "abi": "arm64-v8a",
+  "minSdk": 24,
+  "size": 17257254,
+  "sha256": "b966f5af6968d7f2aec6d96b7c9aa2e198941571be59e27c23d1867233b44302",
+  "assetName": "ChillEast-android-arm64-v8a.apk",
+  "downloadUrl": "https://github.com/Jokerer1/nongda-downloads/releases/download/v1.2.4/ChillEast-android-arm64-v8a.apk",
+  "latestUrl": "https://github.com/Jokerer1/nongda-downloads/releases/latest/download/ChillEast-android-arm64-v8a.apk",
+  "releaseUrl": "https://github.com/Jokerer1/nongda-downloads/releases/tag/v1.2.4",
+  "repoUrl": "https://github.com/Jokerer1/nongda-downloads",
+  "pageUrl": "https://fufubot.xyz/dl/ce/",
+  "publishedAt": "2026-12-15T10:07:57Z",
+  "qqGroup": "1106099478",
+  "notes": [
+    "新增宿舍热水控制、用水记录与扫码直连功能",
+    "新增图书馆座位预约历史",
+    "阳光服务新增「我的诉求」",
+    "新增 4×4 周课表桌面小组件，并在新手指引中加入桌面小组件预览与引导",
+    "新增用户协议与隐私政策页面，统计分析接入隐私同意授权控制",
+    "优化速度与安装包体积",
+    "修复了一些问题"
+  ]
+}
