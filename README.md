@@ -1,20 +1,17 @@
-# nongda-downloads
+# 农大校园 下载节点
 
-农大校园相关 APK 的下载节点。
+本仓库用于分发「农大校园」Android 客户端（个人制作，非官方，与湖南农业大学官方无关）。
 
-- 下载页: https://fufubot.xyz/dl/ce/
-- 仓库: https://github.com/Jokerer1/nongda-downloads
-- 最新元数据: https://fufubot.xyz/dl/ce/latest.json (GitHub 侧同文件: latest.json)
+- 最新版本：1.7.37（84）
+- ABI：arm64-v8a · Android 7.0+（minSdk 24）
+- 下载页：https://fufubot.xyz/dl/nongda/
+- 直链：https://github.com/Jokerer1/nongda-downloads/releases/download/v1.7.37/nongda-campus-1.7.37-arm64.apk
+- SHA-256：c9515103b615d1bf851890f9d32fa41a89c24c1c85dc728c57c2d139a9bb180a
+- 官网：https://fufubot.xyz/
+- 反馈 QQ 群：1106099478
 
-## 当前发布
+## 发布新版本
 
-- ChillEast 1.2.4 (arm64-v8a)
-- 文件: ChillEast-android-arm64-v8a.apk (17,257,254 bytes)
-- SHA-256: b966f5af6968d7f2aec6d96b7c9aa2e198941571be59e27c23d1867233b44302
-- 上游: https://github.com/SoilZhu/ChillEast (MIT)
-
-## 发新版流程
-
-1. 用固定资产名 ChillEast-android-arm64-v8a.apk 新建 Release（tag 如 v1.2.5）
-2. 更新 latest.json 的 versionName / versionCode / size / sha256 / downloadUrl / releaseUrl / notes
-3. 同步 fufubot.xyz/dl/ce/index.html 的版本号、大小、校验值与更新说明
+1. 构建 arm64-v8a APK，记录 SHA-256 与大小。
+2. 新建 GitHub Release（tag 用版本号），上传资产 `nongda-campus-<version>-arm64.apk`。
+3. 更新 `latest.json` 与 https://fufubot.xyz/dl/nongda/ 静态页的版本、大小、校验值、更新说明。
