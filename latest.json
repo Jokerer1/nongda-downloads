@@ -1,26 +1,21 @@
 {
     "name":  "农大校园",
-    "versionName":  "1.7.42",
-    "versionCode":  89,
+    "versionName":  "1.7.43",
+    "versionCode":  90,
     "platform":  "android",
     "abi":  "arm64-v8a",
     "minSdk":  24,
-    "size":  22399649,
-    "sha256":  "4bd983b9f4d3f5aa74b67a967f118f2f231af6abe1c543660fa0cec3d7cfad17",
-    "assetName":  "nongda-campus-1.7.42-arm64.apk",
-    "downloadUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/download/v1.7.42/nongda-campus-1.7.42-arm64.apk",
-    "latestUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/latest/download/nongda-campus-1.7.42-arm64.apk",
-    "releaseUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/tag/v1.7.42",
+    "size":  22399645,
+    "sha256":  "ac60c87ec29e8a0ddbdb5cb8d7a914e11ad3765763fb7748f6148142c06a905e",
+    "assetName":  "nongda-campus-1.7.43-arm64.apk",
+    "downloadUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/download/v1.7.43/nongda-campus-1.7.43-arm64.apk",
+    "latestUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/latest/download/nongda-campus-1.7.43-arm64.apk",
+    "releaseUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/tag/v1.7.43",
     "repoUrl":  "https://github.com/Jokerer1/nongda-downloads",
     "pageUrl":  "https://fufubot.xyz/dl/nongda/",
-    "publishedAt":  "2026-12-16T03:50:19Z",
+    "publishedAt":  "2026-12-16T03:54:01Z",
     "qqGroup":  "1106099478",
     "notes":  [
-                  "更新支持后台下载：走系统下载管理器，退出或划掉应用也会继续下，重新打开自动接上进度；下完校验 SHA-256 再调系统安装，失败自动换镜像，可随时取消。",
-                  "待办支持置顶与分组：可自建分组并按分组筛选；左滑条目露出「置顶 / 移动 / 删除」按钮，停住等你选，不再滑一下就删。",
-                  "待办时间选择改为 24 小时双列滚轮（5 分钟一档 + 常用时间快捷键），替掉原来的时钟圆盘。",
-                  "待办提醒通知修好：通知带标题和正文，多条提醒不再互相覆盖，重启后自动重排；点通知直接进待办页，到点后铃铛自动消失。",
-                  "没开精确闹钟或通知权限时会明确提示，并给「去授权」按钮。",
-                  "课表左右滑动跟手翻页：周视图露出相邻周、松手按惯性翻页，日视图按天滑并可跨周，回本周/今天平滑过渡。"
+                  "后台下载完成后不再自动弹出系统安装页：弹窗只提示「下载完成，点「立即更新」开始安装」，等你点按钮再安装。"
               ]
 }
