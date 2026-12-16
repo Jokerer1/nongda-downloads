@@ -2,11 +2,11 @@
 
 本仓库用于分发「农大校园」Android 客户端（个人制作，非官方，与湖南农业大学官方无关）。
 
-- 最新版本：1.7.39（86）
+- 最新版本：1.7.41（88）
 - ABI：arm64-v8a · Android 7.0+（minSdk 24）
 - 下载页：https://fufubot.xyz/dl/nongda/
-- 直链：https://github.com/Jokerer1/nongda-downloads/releases/download/v1.7.39/nongda-campus-1.7.39-arm64.apk
-- SHA-256：f6e3c45ff2bab1dd1e2f72ecea5e1c080cd82fd24bf56ac1a9465d833ba85d73
+- 直链：https://github.com/Jokerer1/nongda-downloads/releases/download/v1.7.41/nongda-campus-1.7.41-arm64.apk
+- SHA-256：05b8c6b518e28dcff15133eedbf947d7fcbce59e88470be96bb55a20af949566
 - 官网：https://fufubot.xyz/
 - 反馈 QQ 群：1106099478
 
