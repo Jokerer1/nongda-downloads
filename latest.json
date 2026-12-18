@@ -1,21 +1,22 @@
 {
     "name":  "农大校园",
-    "versionName":  "1.7.43",
-    "versionCode":  90,
+    "versionName":  "1.7.44",
+    "versionCode":  91,
     "platform":  "android",
     "abi":  "arm64-v8a",
     "minSdk":  24,
-    "size":  22399645,
-    "sha256":  "ac60c87ec29e8a0ddbdb5cb8d7a914e11ad3765763fb7748f6148142c06a905e",
-    "assetName":  "nongda-campus-1.7.43-arm64.apk",
-    "downloadUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/download/v1.7.43/nongda-campus-1.7.43-arm64.apk",
-    "latestUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/latest/download/nongda-campus-1.7.43-arm64.apk",
-    "releaseUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/tag/v1.7.43",
+    "size":  22466081,
+    "sha256":  "982d49ca444f8c777125ccafd05159220b17797d01a141ddb9e2da4fc68e3503",
+    "assetName":  "nongda-campus-1.7.44-arm64.apk",
+    "downloadUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/download/v1.7.44/nongda-campus-1.7.44-arm64.apk",
+    "latestUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/latest/download/nongda-campus-1.7.44-arm64.apk",
+    "releaseUrl":  "https://github.com/Jokerer1/nongda-downloads/releases/tag/v1.7.44",
     "repoUrl":  "https://github.com/Jokerer1/nongda-downloads",
     "pageUrl":  "https://fufubot.xyz/dl/nongda/",
-    "publishedAt":  "2026-12-16T03:54:01Z",
-    "qqGroup":  "1106099478",
+    "publishedAt":  "2026-12-18T10:41:14Z",
     "notes":  [
-                  "后台下载完成后不再自动弹出系统安装页：弹窗只提示「下载完成，点「立即更新」开始安装」，等你点按钮再安装。"
+                  "更新前强制校验安装包 SHA-256 与本应用签名一致，不一致直接拒绝安装。",
+                  "全局适配大字体（最大 1.6 倍），首页「接下来」提示不再截断。",
+                  "修复图书馆预约数据格式异常时解析失败的问题。"
               ]
 }
